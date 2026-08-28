@@ -1,7 +1,7 @@
 # 🌱 Crop Logic
 
 ## Smart Farming Assistant
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/66c129a6-aad3-4d34-b928-05da5d164ca2" />
+<img width="1268" height="1240" alt="image" src="https://github.com/user-attachments/assets/bb1cef63-aafc-4bed-a1d0-a4ae180fc1af" />
 
 > A first-year Computer Science project developed at 
 > Tshwane University of Technology (TUT).
