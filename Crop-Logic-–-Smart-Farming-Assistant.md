@@ -118,3 +118,15 @@ identify mistakes, and explore possible solutions.
 Crop Logic was therefore more than a university assignment.
 
 It was one of my first steps into software development.
+
+### Crop Logic – Smart Farming Assistant
+
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/3bef3074-7f49-403a-8ce2-f8ad369f04c6" />
+
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/0a88fb04-39a4-4c63-b3d4-59426c473e9d" />
+
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/e2f90595-29a4-4a68-a0d2-e810d2d500fa" />
+
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/6bf44300-0e55-4f3f-8461-dbe073f5fe8f" />
+
+This screenshot showcases the Crop Logic platform and its **Sherwon AI** assistant. The platform brings farming guidance, weather information, fertilizer calculations, farming tips, and community discussions together in one place, helping users learn, plan, and make better farming decisions.
